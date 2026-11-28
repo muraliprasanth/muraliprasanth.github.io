@@ -1,12 +1,11 @@
-/* Anonymous feedback box for Murali's public sites (added 2026-11-24).
-   Put <section data-feedback-site="KEY"></section> where the box should be and load this file with defer.
-   It sends one text message to the shared feedback API of the Watch Map project (Cloudflare D1 "mcu-feedback").
-   KEY must be listed in SITES in mcu-watch-map/lib/feedback.js for this page's origin, or the API refuses it.
+/* Anonymous "Wanna say something?" box of the portfolio.
+   Put <section data-feedback-site="portfolio"></section> where the box should be and load this file with defer.
+   It sends one text message to this portfolio's own feedback endpoint (a Cloudflare Pages Function with its own D1 database).
    Nothing about the visitor is stored here; the server keeps the text, the time and a keyed hash of the IP
-   address (only to limit how often one address can post). Messages are mailed to the owner, never shown publicly. */
+   address (only to limit how often one address can post). Messages are never shown publicly. */
 (function () {
   "use strict";
-  var API = "https://mcu-watch-map.pages.dev/api/feedback";
+  var API = "https://mp-portfolio-feedback.pages.dev/api/feedback";
   var MAX = 1000;
 
   function el(tag, props, style) {
