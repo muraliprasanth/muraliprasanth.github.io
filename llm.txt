@@ -8,4 +8,4 @@
 
 ## Notes
 
-- Only resume-level work detail is shown. Feedback can be sent from the box at the bottom of the portfolio.
+- Only resume-level work detail is shown.
