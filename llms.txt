@@ -5,6 +5,7 @@
 ## Pages
 
 - [Portfolio](https://muraliprasanth.github.io/): work, skills, projects and how to get in touch
+- [Resume](https://muraliprasanth.github.io/resume/): the same work on one page
 
 ## Notes
 
