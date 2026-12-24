@@ -13,6 +13,10 @@ updates VERSION, this file and the version on the pages, and makes one commit an
 
 <!-- new versions go below this line -->
 
+## v1.3.1 (2026-12-24)
+
+- Update dates and facts to 24 Dec 2026
+
 ## v1.3.0 (2026-11-29)
 
 - Feedback box removed
